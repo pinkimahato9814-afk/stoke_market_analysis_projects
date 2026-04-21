@@ -11,6 +11,15 @@ Measure risk (volatility)
 Support investment decision-making
 Detect trading opportunities
 
+
+
+
+**Reports on price_trends:**
+I used the closing price and moving averages to identify whether the stock was in an upward or downward trend. If the closing price stayed above the 20-day moving average, I treated it as bullish. I also compared the 20-day and 50-day moving averages to confirm the broader trend direction.
+
+**Reports on Measure Risk(volatility)**
+“The stock experienced extreme volatility in the early period, indicating high market uncertainty and elevated investment risk.”
+
 <mark>2.Business Problem<mark>
 
 
@@ -53,27 +62,22 @@ High - Low (daily fluctuation)
 
 <mark>6.  Analysis Requirements<mark>
 
+**Volatility Analysis**
+Calculate standard deviation of returns
+Identify high-risk periods
 
-    **🔹 Trend Analysis**
-    Analyze closing price over time
-    Identify bullish (uptrend) or bearish (downtrend) patterns
+**Volume Analysis**
+Detect high trading activity days
+Correlate volume with price movement
 
-    **🔹 Volatility Analysis**
-    Calculate standard deviation of returns
-    Identify high-risk periods
+**Moving Average Analysis**
+20-day / 50-day moving average
+Identify buy/sell signals
 
-    **🔹 Volume Analysis**
-    Detect high trading activity days
-    Correlate volume with price movement
-
-    **🔹 Moving Average Analysis**
-    20-day / 50-day moving average
-    Identify buy/sell signals
-
-     **🔹 Event Impact Analysis**
-    Analyze effect of:
-    Dividends
-    Stock splits
+**Event Impact Analysis**
+Analyze effect of:
+Dividends
+Stock splits
 
 
 
